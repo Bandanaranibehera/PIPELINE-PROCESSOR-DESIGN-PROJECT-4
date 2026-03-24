@@ -1,4 +1,4 @@
-module tb;
+module tb_pipeline;
 reg clk;
 pipeline_cpu uut(clk);
 
